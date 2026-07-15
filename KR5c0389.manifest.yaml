@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR5c0389/v1
 canonical_location: https://kanripo.org/bkk/KR5c0389/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 老子乙本卷前古佚書
   identifiers:
@@ -18,15 +18,15 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR5c0389_001.yaml, hash: 'sha256:808419bfdec369ca979102ad6a12e2c442d295ae744ac7f2fa7ed8d3c2038c6b'}
-  - {seq: 2, filename: KR5c0389_002.yaml, hash: 'sha256:3da52aa7a83aeb9dd0074c80688a2f22641db28134b2f0facbfba2864a8419c7'}
-  - {seq: 3, filename: KR5c0389_003.yaml, hash: 'sha256:0d460ebcf22f9a708c2a4cab55dc8f017d8ffe466defb7dbacdd1da5fedd1ea3'}
-  - {seq: 4, filename: KR5c0389_004.yaml, hash: 'sha256:f7c533ecb6ee1d9b5df8f128244463eecaa22b4654ee233f8cd9ab2b70bf0781'}
+  - {seq: 1, filename: KR5c0389_001.yaml, hash: 'sha256:15eb5de2ef092f1944e90f1a1d9e82a43acf373c5de4503f42e549072b561d07'}
+  - {seq: 2, filename: KR5c0389_002.yaml, hash: 'sha256:9a762bc1d94306c3e96802c934c0dd2288a4b12d700a187162103b8eb44feb4c'}
+  - {seq: 3, filename: KR5c0389_003.yaml, hash: 'sha256:e9475c129cdd8a2645ec4dab1e0644a11dc69edd37e49068a0b73c3f4ad1d42c'}
+  - {seq: 4, filename: KR5c0389_004.yaml, hash: 'sha256:729764b80d301c690c144ebe30f54a1c3e0b6b506e181510dfe642b29e9632ea'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR5c0389_001.markers.yaml, hash: 'sha256:a573ecf22e5f5edd7f171c25a87fc3c032369f152b9ebb24c618f0da3d071b33'}
-  - {seq: 2, role: markers, filename: assets/KR5c0389_002.markers.yaml, hash: 'sha256:390400d72732ee49a99cab13134dc7da4fa37ae4051f97e8fe1ce4090866ae64'}
-  - {seq: 3, role: markers, filename: assets/KR5c0389_003.markers.yaml, hash: 'sha256:8b1d544848bfc59714a19bd05bcaa50d3cc89976b51f4fa1a70dc3b1d534b125'}
-  - {seq: 4, role: markers, filename: assets/KR5c0389_004.markers.yaml, hash: 'sha256:dbda88ccfaf4b63cfdd8e333e897d92599685be44d74b4620ce9c7d3647d5f20'}
+  - {seq: 1, role: markers, filename: assets/KR5c0389_001.markers.yaml, hash: 'sha256:10d3eb0a18997491061f195ab0e600167d8258e74e32e6ef029e489549da9bb9'}
+  - {seq: 2, role: markers, filename: assets/KR5c0389_002.markers.yaml, hash: 'sha256:885d8547360ba6b97e85dfc9cc9e6b90df37ea8273660b4e573c38a67f84d3c7'}
+  - {seq: 3, role: markers, filename: assets/KR5c0389_003.markers.yaml, hash: 'sha256:3477833833530de0d6888e226d44fe0c49df25d980c603fc132ded5688bf4e41'}
+  - {seq: 4, role: markers, filename: assets/KR5c0389_004.markers.yaml, hash: 'sha256:a3bec1d949acf314869ea38e838c0c6f7913462a6fe31b7f15c6b4ad052c2b96'}
 table_of_contents:
 - ref:
     seq: 1
@@ -68,4 +68,7 @@ table_of_contents:
   label: 馬王堆漢墓帛書老子乙本卷前古佚書道原
   type: section
   level: 1
-hash: sha256:9c06fea9bc6b232d8a15e49564eebc7ecdcb7d2c70c0199f3021cb36e2827308
+hash: sha256:338b2983ddb002dc63bcb6b19c3ae150660709927c68b295bae759fb5efdbf52
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
